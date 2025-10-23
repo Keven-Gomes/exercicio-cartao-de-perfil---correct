@@ -1,37 +1,37 @@
-@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap');
-
-body{
+body {
     background-color: var(--background-color);
-    height: 100vh;
     font-family: 'Kumbh Sans', sans-serif;
-    font-size: 18px;
+    font-size: 1.125rem;
+    height: 100vh;
 }
 
-hr{
+hr {
     width: 100%;
+    opacity: 0.3;
 }
 
-.container{
+.container {
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     height: 100%;
+    padding: 0 25px;
 }
 
-.card{
+.card {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
-    background-color: #fff;
+    background-color: #ffffff;
     border-radius: 10px;
-    margin: 20px;
     width: 330px;
     height: 350px;
+    margin: 20px;
 }
 
-.card .profile-informations{
+.card .profile-informations {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -40,12 +40,12 @@ hr{
     height: 100%;
 }
 
-.card .profile-informations img{
+.card .profile-informations img {
     border-radius: 50%;
     margin-top: 20px;
 }
 
-.card .profile-numbers{
+.card .profile-numbers {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -54,13 +54,23 @@ hr{
     text-align: center;
 }
 
-.profile-numbers .info .counter, 
-.card .profile-informations p{
+.profile-numbers .info .counter,
+.card .profile-informations p {
     font-weight: 700;
 }
 
 .card .profile-informations .age,
-.card .profile-informations .city, 
-.profile-numbers .info .counter-type{
+.card .profile-informations .city,
+.profile-numbers .info .counter-type {
     color: var(--text-color);
+}
+
+@media screen and (min-width: 375px) and (max-width: 812px) {
+    hr {
+        opacity: 1;
+    }
+
+    .container {
+        padding: 0 25px;
+    }
 }
